@@ -1,0 +1,7 @@
+optiland
+matplotlib
+scipy
+rich        # needed by lens.info() / check_system() (1b.py, 1e.py)
+vtk         # lens.draw3D()
+zmxtools    # only for the Thorlabs .zar import at the end of 1_over_f.py
+pytest      # tests/
